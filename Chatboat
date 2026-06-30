@@ -2,7 +2,7 @@ def get_bot_response(user_input):
     user_input = user_input.strip().lower()
 
     if "hello" in user_input or "hi" in user_input:
-        return "Hi!How can I help you"
+        return "Heyyyy!"
     elif "how are you" in user_input:
         return "I'm fine, thanks!"
     elif "bye" in user_input or "goodbye" in user_input:
